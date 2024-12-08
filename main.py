@@ -78,7 +78,7 @@ def erraten(wort, erratene_buchstaben, dev=False):
 
 def platzhalter_aktualisieren(richtiges_wort, liste, print_out):
     with sentry_sdk.start_transaction(
-            op="update_placeholder", name="Platzhalter aktualisieren"
+        op="update_placeholder", name="Platzhalter aktualisieren"
     ):
         if len(liste) == 0:
             wort_platzhalter = "_" * len(richtiges_wort)
@@ -241,7 +241,7 @@ def log_in():
         USER_INP = simpledialog.askstring(
             title="Hangman",
             prompt="Bitte gib deine Email-Adresse ein, um deine Punkte zu speichern. Deine "
-                   "Email-Adresse wird nicht an Dritte weitergegeben.",
+            "Email-Adresse wird nicht an Dritte weitergegeben.",
         )
 
         if "@" not in USER_INP or "." not in USER_INP or USER_INP is None:
